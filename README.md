@@ -59,7 +59,7 @@ node init-db.js
 │   ├── authController.js    # Authentication logic
 │   ├── runController.js     # Running session logic
 │   ├── territoryController.js # Territory management logic
-│   └── leaderboardController.js # Leaderboard logic
+│   └── leaderboardController.js # Leaderboard logicff
 ├── models/
 │   ├── User.js              # User model
 │   ├── RunningSession.js    # Running session model
@@ -105,7 +105,7 @@ node init-db.js
 ### 1. Clone and Setup
 
 ```bash
-cd "d:\Study\4.1\Attachment\Territory App\Test4"
+cd "Territory-Runner"
 npm install
 ```
 
